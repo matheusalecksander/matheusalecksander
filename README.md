@@ -2,6 +2,8 @@
 
 **Full Stack Software Engineer** · TypeScript · Node.js · React · Python · Brazil 🇧🇷
 
+🌐 **Portfolio:** [matheusalecksander.github.io](https://matheusalecksander.github.io/)
+
 I build and run production systems end to end, from understanding the business problem to deploying the software and keeping it healthy in production. Today I work in logistics, where the software the operation runs on can't stop: transportation management, reverse logistics, partner integrations and operational dashboards. Much of it sits next to legacy systems that have to keep working while we replace them.
 
 ## What I bring
